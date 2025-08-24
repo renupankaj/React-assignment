@@ -1,0 +1,10 @@
+.editBtn {    
+    border: none;
+    color: white;
+    float: right;
+    background: none;
+}
+.cardDisplay {
+    display: flex;
+    flex-direction: row;
+}

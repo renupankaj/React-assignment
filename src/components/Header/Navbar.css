@@ -1,0 +1,19 @@
+.background-white {
+    background-color: rgb(236, 235, 235);
+    color: #9E9E9E;
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+
+.background-blue {
+    color: white;
+    background-color: #0d6efd;
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+
+.header-links {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
